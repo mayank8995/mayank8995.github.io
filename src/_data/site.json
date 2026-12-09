@@ -36,15 +36,16 @@
   "experience": [
     {
       "role": "Full Stack Engineer",
-      "company": "Freelancing",
+      "company": "Independent Engineering Projects",
       "url": "",
-      "period": "2024 to present",
-      "location": "Bengaluru, India",
-      "summary": "Full stack developer building scalable applications",
+      "period": "Jun 2026 to present",
+      "location": "India",
+      "summary": "Self-directed full-stack and AI projects, built and deployed end to end",
       "highlights": [
+        "Built and deployed a workforce management dashboard (React, TypeScript, Node/Express, MongoDB) with role-based access, employee directory, analytics and project tracking.",
+        "Integrated an LLM chat assistant (OpenAI Responses API) behind a provider-agnostic wrapper, hardened against prompt injection with layered controls and server-side sanitization of conversation history.",
         "Built and deployed a multi-user RAG notes assistant (React, Node/Express, MongoDB Atlas Vector Search) with per-user retrieval filtering, streaming answers, Firebase Auth.",
-        " Integrated an LLM-powered chat assistant (OpenAI Responses API) behind a provider-agnostic wrapper. Hardened the assistant against prompt injection using layered instruction-level and mechanical controls, with server-side validation and sanitization of client-supplied conversation history",
-        "Workforce management dashboard supporting role-based access, employee directory, analytics & insights, project tracking."
+        "Built and deployed a Kanban task board (React) with drag-and-drop between columns and task creation and editing."
       ],
       "stack": [
         "React",
@@ -56,6 +57,18 @@
         "RAG",
         "MCP"
       ]
+    },
+    {
+      "role": "UPSC Civil Services Examination",
+      "company": "Personal Goal Pursuit",
+      "url": "",
+      "period": "Feb 2024 to Jun 2026",
+      "location": "India",
+      "summary": "Full-time preparation for the UPSC Civil Services Examination",
+      "highlights": [
+        "Dedicated full-time self-study for the UPSC Civil Services Examination, building discipline, time management and structured analytical thinking and writing; concluded and returned to software engineering in June 2026."
+      ],
+      "stack": []
     },
     {
       "role": "Senior Software Enginner - Frontend",
