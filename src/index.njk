@@ -142,7 +142,6 @@ permalink: /
         <div class="expertise">
           {%- for g in site.expertise %}
           <div class="card skill reveal" style="transition-delay:{{ loop.index0 * 70 }}ms">
-            <span class="skill-num">0{{ loop.index }}</span>
             <h3>{{ g.title }}</h3>
             <p>{{ g.description }}</p>
             <div class="tags">{% for it in g.items %}<span class="tag">{{ it }}</span>{% endfor %}</div>
@@ -170,7 +169,6 @@ permalink: /
           <p class="principles-title">How I work</p>
           {%- for pr in site.principles %}
           <div class="principle">
-            <span>{{ loop.index }}</span>
             <div><h3>{{ pr.title }}</h3><p>{{ pr.text }}</p></div>
           </div>
           {%- endfor %}
@@ -182,7 +180,6 @@ permalink: /
     <section id="contact" class="section">
       <div class="wrap">
         <div class="contact reveal">
-          <p class="kicker center"><span>05</span> Contact</p>
           <h2>Building something people will love to use?</h2>
           <p>I'm open to mid and senior frontend roles, and always happy to talk React, design systems, performance or accessibility.</p>
           <div class="cta center">
